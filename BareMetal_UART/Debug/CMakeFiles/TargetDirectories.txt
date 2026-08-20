@@ -1,0 +1,3 @@
+C:/Shardul/STM_BareMetal_Projects/BareMetal_UART/Debug/CMakeFiles/BareMetal_UART.dir
+C:/Shardul/STM_BareMetal_Projects/BareMetal_UART/Debug/CMakeFiles/edit_cache.dir
+C:/Shardul/STM_BareMetal_Projects/BareMetal_UART/Debug/CMakeFiles/rebuild_cache.dir
